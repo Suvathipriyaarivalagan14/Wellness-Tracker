@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Help | WellnessTrack</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="storage.js" defer></script>
+  <script src="progress.js" defer></script>
+  <script src="habits.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="help">
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">WellnessTrack</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="help.html" class="active">Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <section class="card">
+      <h1>Help & FAQ</h1>
+      <details>
+        <summary>How do I add a new habit?</summary>
+        <p>Open Add Habit page, fill name/category/frequency, and click Save Habit.</p>
+      </details>
+      <details>
+        <summary>How is progress calculated?</summary>
+        <p>Progress = completed habits / total habits x 100 for selected day or range.</p>
+      </details>
+      <details>
+        <summary>Where is my data stored?</summary>
+        <p>All data is stored in your browser using localStorage.</p>
+      </details>
+      <article class="mt-2">
+        <h2>Instructions</h2>
+        <ol>
+          <li>Login with username and password.</li>
+          <li>Create habits and goals.</li>
+          <li>Track completion daily.</li>
+          <li>Review charts and insights regularly.</li>
+        </ol>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

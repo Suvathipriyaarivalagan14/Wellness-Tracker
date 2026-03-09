@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Goals | WellnessTrack</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="storage.js" defer></script>
+  <script src="progress.js" defer></script>
+  <script src="habits.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="goals">
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="dashboard.html" class="brand">WellnessTrack</a>
+      <nav class="main-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="goals.html" class="active">Goals</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <section class="card form-card">
+      <h1>Goal Setting</h1>
+      <!-- Goal creation form -->
+      <form id="goalForm" class="form-grid">
+        <label for="goalTitle">Goal Title</label>
+        <input id="goalTitle" name="goalTitle" type="text" required />
+
+        <label for="goalTarget">Target Completions</label>
+        <input id="goalTarget" name="goalTarget" type="number" min="1" required />
+
+        <button type="submit" class="btn btn-primary">Create Goal</button>
+      </form>
+      <p id="goalMessage" class="message"></p>
+    </section>
+
+    <section class="card">
+      <h2>Your Goals</h2>
+      <div id="goalList" class="list"></div>
+    </section>
+  </main>
+</body>
+</html>
+

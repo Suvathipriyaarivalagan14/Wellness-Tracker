@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reminders | WellnessTrack</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="storage.js" defer></script>
+  <script src="progress.js" defer></script>
+  <script src="habits.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="reminders">
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="dashboard.html" class="brand">WellnessTrack</a>
+      <nav class="main-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="reminders.html" class="active">Reminders</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <section class="card">
+      <h1>Reminder Settings</h1>
+      <label class="toggle">
+        <input type="checkbox" id="globalReminderToggle" />
+        <span>Enable reminders</span>
+      </label>
+      <div id="reminderHabitList" class="list mt-2"></div>
+    </section>
+  </main>
+</body>
+</html>
+

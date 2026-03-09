@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | WellnessTrack</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="storage.js" defer></script>
+  <script src="progress.js" defer></script>
+  <script src="habits.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="login">
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand">WellnessTrack</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="login.html" class="active">Login</a>
+        <a href="help.html">Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <section class="card form-card">
+      <h1>Login</h1>
+      <p class="subtle">Enter your details to access your dashboard.</p>
+      <!-- Login form with simple validation -->
+      <form id="loginForm" class="form-grid">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" required />
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" required />
+
+        <button type="submit" class="btn btn-primary">Login</button>
+      </form>
+      <p id="loginMessage" class="message"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Track better every day.</p>
+    </div>
+  </footer>
+</body>
+</html>

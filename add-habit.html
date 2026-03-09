@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Habit | WellnessTrack</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="storage.js" defer></script>
+  <script src="progress.js" defer></script>
+  <script src="habits.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="add-habit">
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="dashboard.html" class="brand">WellnessTrack</a>
+      <nav class="main-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="habit-list.html">Habits</a>
+        <a href="add-habit.html" class="active">Add Habit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <section class="card form-card">
+      <h1>Add Habit</h1>
+      <!-- Habit creation form -->
+      <form id="habitForm" class="form-grid">
+        <label for="habitName">Habit Name</label>
+        <input id="habitName" name="habitName" type="text" required />
+
+        <label for="habitCategory">Category</label>
+        <select id="habitCategory" name="habitCategory" required>
+          <option value="">Select category</option>
+          <option value="Fitness">Fitness</option>
+          <option value="Nutrition">Nutrition</option>
+          <option value="Mindfulness">Mindfulness</option>
+          <option value="Sleep">Sleep</option>
+          <option value="Productivity">Productivity</option>
+        </select>
+
+        <label for="habitFrequency">Frequency</label>
+        <select id="habitFrequency" name="habitFrequency" required>
+          <option value="">Select frequency</option>
+          <option value="Daily">Daily</option>
+          <option value="Weekdays">Weekdays</option>
+          <option value="3x Weekly">3x Weekly</option>
+          <option value="Weekly">Weekly</option>
+        </select>
+
+        <button type="submit" class="btn btn-primary">Save Habit</button>
+      </form>
+      <p id="habitMessage" class="message"></p>
+    </section>
+  </main>
+</body>
+</html>
+

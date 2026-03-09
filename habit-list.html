@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habit List | WellnessTrack</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="storage.js" defer></script>
+  <script src="progress.js" defer></script>
+  <script src="habits.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="habit-list">
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="dashboard.html" class="brand">WellnessTrack</a>
+      <nav class="main-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="habit-list.html" class="active">Habits</a>
+        <a href="add-habit.html">Add Habit</a>
+        <a href="tracker.html">Tracker</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <section class="title-row">
+      <h1>Your Habits</h1>
+      <a href="add-habit.html" class="btn btn-secondary">Create New</a>
+    </section>
+    <section class="card">
+      <div id="habitListContainer" class="list">
+        <!-- Habit cards rendered from localStorage -->
+      </div>
+    </section>
+  </main>
+</body>
+</html>
+

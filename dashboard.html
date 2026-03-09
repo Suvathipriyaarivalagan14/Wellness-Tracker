@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | WellnessTrack</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="storage.js" defer></script>
+  <script src="progress.js" defer></script>
+  <script src="habits.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-page="dashboard">
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="dashboard.html" class="brand">WellnessTrack</a>
+      <nav class="main-nav">
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="habit-list.html">Habits</a>
+        <a href="tracker.html">Tracker</a>
+        <a href="charts.html">Charts</a>
+        <a href="goals.html">Goals</a>
+        <a href="reminders.html">Reminders</a>
+        <a href="insights.html">Insights</a>
+        <a href="profile.html">Profile</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <section class="title-row">
+      <h1>Dashboard</h1>
+      <a href="add-habit.html" class="btn btn-primary">Add Habit</a>
+    </section>
+
+    <section class="stats-grid" id="dashboardStats">
+      <!-- Stats cards are injected by JavaScript -->
+    </section>
+
+    <section class="card">
+      <h2>Today's Habits</h2>
+      <div id="todayHabits" class="list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Stay consistent, one day at a time.</p>
+    </div>
+  </footer>
+</body>
+</html>
+

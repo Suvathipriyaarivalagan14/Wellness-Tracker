@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Progress Charts | WellnessTrack</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="storage.js" defer></script>
+  <script src="progress.js" defer></script>
+  <script src="habits.js" defer></script>
+  <script src="app.js" defer></script>
+</head
+<body data-page="charts">
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="dashboard.html" class="brand">WellnessTrack</a>
+      <nav class="main-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="charts.html" class="active">Charts</a>
+        <a href="insights.html">Insights</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1>Progress Charts</h1>
+    <section class="two-col">
+      <article class="card">
+        <h2>Weekly Progress</h2>
+        <div id="weeklyChart" class="chart"></div>
+      </article>
+      <article class="card">
+        <h2>Monthly Progress</h2>
+        <div id="monthlyChart" class="chart"></div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
+
